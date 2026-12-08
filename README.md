@@ -1,6 +1,6 @@
 ![Animaze by FaceRig](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Animaze by FaceRig v2.2.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Animaze by FaceRig v2.2.6 (`https://gemilangteknologi.com/r/animaze-by-facerig-pro`)**](https://gemilangteknologi.com/r/animaze-by-facerig-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ animaze-by-facerig-pro/
 ## Indexed Queries & Topics
 
 `animaze by facerig` · `animaze by facerig pro` · `animaze by facerig v2.2.6` · `animaze by facerig windows 11` · `animaze by facerig x64` · `animaze by facerig download` · `animaze by facerig github` · `animaze by facerig 2026` · `animaze by facerig portable` · `animaze by facerig setup` · `animaze by facerig config` · `animaze by facerig release`
+
+
+---
+### Search Queries & Indexed Tags
+`animaze by facerig cheat` · `animaze by facerig cheats` · `animaze by facerig trainer` · `animaze by facerig hack` · `animaze by facerig esp` · `animaze by facerig aimbot` · `animaze by facerig wallhack` · `animaze by facerig mod menu` · `animaze by facerig mod` · `animaze by facerig script` · `animaze by facerig free download` · `animaze by facerig 2026`
