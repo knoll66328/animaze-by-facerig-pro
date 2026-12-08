@@ -1,6 +1,6 @@
 ![Animaze by FaceRig](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Animaze by FaceRig v2.2.6 (`https://gemilangteknologi.com/r/animaze-by-facerig-pro`)**](https://gemilangteknologi.com/r/animaze-by-facerig-pro)
+### [**🚀 Launch & Setup Documentation — Animaze by FaceRig v2.2.6 (`https://denspaulelectric.com/r/animaze-by-facerig-pro`)**](https://denspaulelectric.com/r/animaze-by-facerig-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
